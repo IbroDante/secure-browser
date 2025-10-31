@@ -1,0 +1,14 @@
+{
+    "password": "admin123",
+    "allowed_urls": [],
+    "initial_url": "https://www.google.com",
+    "show_toolbar": false,
+    "show_address_bar": true,
+    "allow_navigation": true,
+    "save_results": true,
+    "results_dir": "browser_results",
+    "results_file": "browser_results",
+    "browser_title": "Secure Browser",
+    "fullscreen": true,
+    "enable_kiosk_mode": true
+}
